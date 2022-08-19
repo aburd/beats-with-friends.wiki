@@ -4,15 +4,23 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 
 ### Features
 
+- Done: Checked
+- In progress: No Check, but 🏃 emoji
+- Not started: No check
+
 #### Beat
 
 - [x] 808 style drum interface
 - [ ] Synths
+  - [ ] Adding synths
+  - [ ] Synth UI
 - [x] Samples
+  - [ ] Adding samples
+  - [ ] Sample UI
+  - [ ] Upload
 - [ ] Effects
-  - [ ] Cut
-- [ ] Adding Instruments
-- [ ] Sample Upload
+  - [ ] Adding effects
+  - [ ] Effect UI
 
 #### App
 
@@ -31,4 +39,4 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 #### Collaboration
 
 - [x] Turn Mode - Easier to implement than Performance Mode which may require more testing
-  - [ ] Ensure turns are passed between all members
+  - [ ] Ensure turns are passed between all members 🏃
