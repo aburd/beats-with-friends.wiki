@@ -4,9 +4,9 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 
 ### Features
 
-- Done: Checked
-- In progress: No Check, but 🏃 emoji
-- Not started: No check
+- **Done**: Checked
+- **In progress**: No Check, but 🏃 emoji
+- **Not started**: No check
 
 #### Beat
 
