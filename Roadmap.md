@@ -29,19 +29,16 @@ Beatmakers should understand the general concept of beats with friends. Collabor
   - [ ] Invite system
 - [ ] Notification system
 - [ ] Performance mode - People can work on the beat simultaneously with each other
-
-## Features
-
-- Sharing finished beats with others
-- Exporting as mp3
-- Avatars, profile, etc.
+- [ ] Sharing - finished beats with others (read-only mode)
+- [ ] Exporting as mp3
 
 #### User
 
 - [x] Alias
 - [x] Avatar
-  - [ ] Upload
-  - [x] Default
+  - [ ] Upload other Photo
+  - [x] Google Profile Photo
+- [ ] Profile Information
 
 #### Collaboration
 
