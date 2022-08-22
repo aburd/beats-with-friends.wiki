@@ -39,4 +39,4 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 #### Collaboration
 
 - [x] Turn Mode - Easier to implement than Performance Mode which may require more testing
-  - [ ] Ensure turns are passed between all members 🏃
+  - [x] Ensure turns are passed between all members
