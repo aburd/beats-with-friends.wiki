@@ -11,9 +11,9 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 #### Beat
 
 - [x] 808 style drum interface
-- [ ] Synths
-  - [ ] Adding synths
-  - [ ] Synth UI
+- [ ] Synths 🏃
+  - [ ] Adding synths 🏃
+  - [ ] Synth UI 🏃
 - [x] Samples
   - [ ] Adding samples
   - [ ] Sample UI
@@ -44,3 +44,4 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 
 - [x] Turn Mode - Easier to implement than Performance Mode which may require more testing
   - [x] Ensure turns are passed between all members
+  - [ ] Chat functionality 🏃
