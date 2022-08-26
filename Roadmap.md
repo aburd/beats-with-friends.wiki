@@ -14,13 +14,22 @@ Beatmakers should understand the general concept of beats with friends. Collabor
 - [ ] Synths 🏃
   - [ ] Adding synths 🏃
   - [ ] Synth UI 🏃
-- [x] Samples
+- [ ] Samples
+  - [x] Has samples
   - [ ] Adding samples
   - [ ] Sample UI
   - [ ] Upload
 - [ ] Effects
   - [ ] Adding effects
   - [ ] Effect UI
+- [ ] Patterns
+  - [x] Has patterns
+  - [ ] Change between patterns
+  - [ ] Add new pattern
+  - [ ] Delete pattern
+- [ ] Sheet (Composition of patterns)
+  - [ ] Has sheet
+  - [ ] Sheet UI
 
 #### App
 
