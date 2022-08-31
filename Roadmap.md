@@ -16,7 +16,7 @@ Beatmakers should understand the general concept of beats with friends. Collabor
   - [ ] Synth UI 🏃
 - [ ] Samples
   - [x] Has samples
-  - [ ] Adding samples
+  - [ ] Adding samples 🏃
   - [ ] Sample UI
   - [ ] Upload
 - [ ] Effects
